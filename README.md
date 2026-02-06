@@ -1,14 +1,14 @@
-# gcc gcc-11.5.0 (Major v11)
+# gcc 11.5.0 (Major v11)
 
 VFX Platform 2025 compatible build package for gcc.
 
 ## Package Information
 
 - **Package Name**: gcc
-- **Version**: gcc-11.5.0
+- **Version**: 11.5.0
 - **Major Version**: 11
 - **Repository**: vfxplatform-2025/gcc-11
-- **Description**: VFX Platform 2025 build package
+- **Description**: GNU Compiler Collection (M83 Toolchain)
 
 ## Build Instructions
 
@@ -20,7 +20,7 @@ rez-build -i
 
 ```
 gcc/
-├── gcc-11.5.0/
+├── 11.5.0/
 │   ├── package.py      # Rez package configuration
 │   ├── rezbuild.py     # Build script
 │   ├── get_source.sh   # Source download script (if applicable)
@@ -29,7 +29,7 @@ gcc/
 
 ## Installation
 
-When built with `install` target, installs to: `/core/Linux/APPZ/packages/gcc/gcc-11.5.0`
+When built with `install` target, installs to: `/core/Linux/APPZ/packages/gcc/11.5.0`
 
 ## Version Strategy
 
